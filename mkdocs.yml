@@ -51,7 +51,9 @@ nav:
   - Specification:
     - Overview: specification/index.md
     - Core Concepts: specification/core-concepts.md
+    - Entity Dictionary: specification/entity-dictionary.md
     - Evidence Schema: specification/evidence-schema.md
+    - Metric Types: specification/metric-types.md
     - Control Mapping: specification/control-mapping.md
     - Scoring Model: specification/scoring-model.md
     - MCP Protocol: specification/mcp-protocol.md
