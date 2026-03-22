@@ -1,0 +1,83 @@
+# ACES — Automated Compliance Evidence Standard
+
+An open protocol for automated compliance evidence collection, scoring, and reporting.
+
+**Docs:** [aces.compliancescorecard.com](https://aces.compliancescorecard.com) · **Discussions:** [GitHub Discussions](https://github.com/ComplianceScorecard/aces/discussions) · **Issues:** [GitHub Issues](https://github.com/ComplianceScorecard/aces/issues)
+
+---
+
+## What is ACES?
+
+ACES defines a machine-readable standard for how compliance evidence is structured, collected, scored, and exchanged between security tools, GRC platforms, and auditors.
+
+It solves the fragmentation problem: every tool exports differently, every auditor asks for different formats, and MSPs spend enormous time manually collecting and normalizing the same evidence repeatedly.
+
+### ACES defines:
+
+- **Evidence Schema** — a common JSON structure for compliance evidence objects
+- **Control Mapping** — how evidence links to controls across CIS, CMMC, SOC 2, NIST CSF, and more
+- **Scoring Model** — deterministic, explainable compliance scores
+- **MCP Protocol** — how AI systems query compliance evidence via the Model Context Protocol
+
+---
+
+## Status
+
+> **Early Draft.** Not yet stable. Community feedback actively sought.
+
+| Component | Status |
+|-----------|--------|
+| Evidence Schema | Draft |
+| Control Mapping | Draft |
+| Scoring Model | Draft |
+| MCP Protocol | Planning |
+| Reference Implementation | Planning |
+
+---
+
+## Quick Example
+
+```json
+{
+  "aces_version": "0.1",
+  "id": "ev_01JNKXAMPLE",
+  "collected_at": "2026-03-22T00:00:00Z",
+  "source": { "tool": "CrowdStrike Falcon", "tenant_id": "acme-corp" },
+  "evidence_type": "endpoint_protection",
+  "description": "EDR agent active on 98% of endpoints",
+  "result": "pass",
+  "control_mappings": [
+    { "framework": "cis-v8",      "control": "10.1" },
+    { "framework": "cmmc-level2", "control": "SI.1.210" }
+  ],
+  "score": { "value": 98, "max": 100, "method": "percentage_coverage" }
+}
+```
+
+---
+
+## Getting Started
+
+Read the [full documentation](https://aces.compliancescorecard.com) or start with:
+
+1. [Core Concepts](https://aces.compliancescorecard.com/specification/core-concepts/)
+2. [Evidence Schema](https://aces.compliancescorecard.com/specification/evidence-schema/)
+3. [Examples](https://aces.compliancescorecard.com/examples/)
+
+---
+
+## Contributing
+
+ACES is community governed. All contributions welcome — from typo fixes to schema proposals.
+
+See [CONTRIBUTING](https://aces.compliancescorecard.com/contributing/) for the RFC process.
+
+---
+
+## License
+
+Apache 2.0 — see [LICENSE](LICENSE)
+
+---
+
+© 2026 ComplianceRisk.io Inc. dba Compliance Scorecard

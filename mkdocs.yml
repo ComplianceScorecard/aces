@@ -1,0 +1,106 @@
+site_name: ACES — Automated Compliance Evidence Standard
+site_description: An open compliance standard for automated evidence collection, scoring, and reporting. Community governed, CSC owned.
+site_author: ComplianceScorecard
+site_url: https://aces.compliancescorecard.com
+
+repo_name: ComplianceScorecard/aces
+repo_url: https://github.com/ComplianceScorecard/aces
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  logo: assets/logo.png
+  favicon: assets/favicon.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+extra_css:
+  - assets/aces.css
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Specification:
+    - Overview: specification/index.md
+    - Core Concepts: specification/core-concepts.md
+    - Evidence Schema: specification/evidence-schema.md
+    - Control Mapping: specification/control-mapping.md
+    - Scoring Model: specification/scoring-model.md
+    - MCP Protocol: specification/mcp-protocol.md
+  - Examples:
+    - Overview: examples/index.md
+    - CIS Controls: examples/cis-controls.md
+    - CMMC Level 2: examples/cmmc-level2.md
+    - SOC 2: examples/soc2.md
+  - Contributing: contributing.md
+  - Changelog: changelog.md
+
+plugins:
+  - search:
+      lang: en
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ComplianceScorecard/aces
+    - icon: fontawesome/solid/globe
+      link: https://compliancescorecard.com
+  generator: false
+
+copyright: "&copy; 2026 ComplianceRisk.io Inc. dba Compliance Scorecard. ACES is open and community governed under Apache 2.0."
