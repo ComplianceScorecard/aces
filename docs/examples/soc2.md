@@ -21,7 +21,7 @@
   "description": "99.95% uptime over trailing 90 days, monitoring active",
   "result": "pass",
   "control_mappings": [
-    { "framework": "soc2", "control": "CC7.1" }
+    { "framework": "soc-2", "control": "CC7.1" }
   ],
   "score": {
     "value": 100,

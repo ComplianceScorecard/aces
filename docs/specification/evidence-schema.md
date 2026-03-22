@@ -308,12 +308,12 @@ Observed in production codebase:
 
 | Key | Framework |
 |-----|-----------|
-| `nist_csf` | NIST Cybersecurity Framework |
-| `nist_800_171` | NIST SP 800-171 |
-| `cmmc` / `cmmc-level1` / `cmmc-level2` | CMMC 2.0 |
-| `soc2` | SOC 2 Trust Services Criteria |
-| `iso_27001` | ISO/IEC 27001 |
-| `pci_dss` | PCI DSS |
+| `nist-csf` | NIST Cybersecurity Framework |
+| `nist-800-171` | NIST SP 800-171 |
+| `cmmc-level1` / `cmmc-level2` | CMMC 2.0 |
+| `soc-2` | SOC 2 Trust Services Criteria |
+| `iso-27001` | ISO/IEC 27001 |
+| `pci-dss` | PCI DSS |
 | `hipaa` | HIPAA Security Rule |
 | `gdpr` | GDPR |
 | `cis-v8` | CIS Controls v8 |

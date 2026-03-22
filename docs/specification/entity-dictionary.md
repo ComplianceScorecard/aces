@@ -133,7 +133,7 @@ Each entry includes the canonical name, definition, alternate names observed in 
 | `description` | text | Framework description |
 
 **Known framework keys (production):**
-`nist_csf`, `nist_800_171`, `cmmc`, `cmmc-level1`, `cmmc-level2`, `soc2`, `iso_27001`, `pci_dss`, `hipaa`, `gdpr`, `cis-v8`, `ftc-safeguards`
+`nist-csf`, `nist-800-171`, `cmmc-level1`, `cmmc-level2`, `soc-2`, `iso-27001`, `pci-dss`, `hipaa`, `gdpr`, `cis-v8`, `ftc-safeguards`
 
 ---
 

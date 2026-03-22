@@ -54,6 +54,7 @@ nav:
     - Entity Dictionary: specification/entity-dictionary.md
     - Evidence Schema: specification/evidence-schema.md
     - Metric Types: specification/metric-types.md
+    - Framework Keys: specification/framework-keys.md
     - Control Mapping: specification/control-mapping.md
     - Scoring Model: specification/scoring-model.md
     - MCP Protocol: specification/mcp-protocol.md

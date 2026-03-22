@@ -29,7 +29,7 @@ Control mappings link Evidence Objects to specific controls within compliance fr
 | CIS Controls | `cis-v8` | v8 |
 | CMMC Level 1 | `cmmc-level1` | 2.0 |
 | CMMC Level 2 | `cmmc-level2` | 2.0 |
-| SOC 2 | `soc2` | 2017 Trust Services Criteria |
+| SOC 2 | `soc-2` | 2017 Trust Services Criteria |
 | NIST CSF | `nist-csf-2` | 2.0 |
 | FTC Safeguards | `ftc-safeguards` | 2023 |
 
