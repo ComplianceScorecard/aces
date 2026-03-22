@@ -63,7 +63,12 @@ nav:
     - CIS Controls: examples/cis-controls.md
     - CMMC Level 2: examples/cmmc-level2.md
     - SOC 2: examples/soc2.md
-  - Contributing: contributing.md
+  - Contributing:
+    - How to Contribute: contributing.md
+    - Connector Guide: contributing/connector-guide.md
+  - Connectors:
+    - Directory: connectors/index.md
+    - Huntress: connectors/huntress.md
   - Changelog: changelog.md
 
 plugins:
