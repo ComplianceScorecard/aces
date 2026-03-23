@@ -1,5 +1,11 @@
 # Metric Types
 
+!!! warning "Draft v0.1"
+    This page is in draft. Content may change before v1.0.
+
+---
+
+
 Every metric row produced by an ACES-compliant connector includes a `metric_type` field that declares how to interpret `metric_value`. Because `metric_value` is always stored as a string, consumers must use `metric_type` to cast it correctly.
 
 See also: [Evidence Schema → metrics array](evidence-schema.md#metrics-array)

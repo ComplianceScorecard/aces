@@ -36,23 +36,29 @@ Start here, in order:
   "aces_version": "0.1",
   "id": "ev_01JNKXAMPLE",
   "collected_at": "2026-03-22T00:00:00Z",
-  "source": {
-    "tool": "CrowdStrike Falcon",
-    "tool_version": "7.x",
-    "tenant_id": "acme-corp"
+  "tenant": {
+    "company_id": "msp-acme",
+    "client_id": "client-acme-corp"
+  },
+  "connector": {
+    "connector_type_id": "sentinelone",
+    "last_sync_status": "success"
   },
   "evidence_type": "endpoint_protection",
   "description": "EDR agent active on 98% of endpoints",
-  "result": "pass",
   "control_mappings": [
-    { "framework": "cis-v8", "control": "10.1" },
-    { "framework": "cmmc-level2", "control": "SI.1.210" }
+    { "framework": "cis-v8",      "control_id": "10.1" },
+    { "framework": "cmmc-level2", "control_id": "SI.1.210" }
   ],
-  "score": {
-    "value": 98,
-    "max": 100,
-    "method": "percentage_coverage"
-  }
+  "metrics": [
+    {
+      "category": "endpoint_protection",
+      "metric_key": "agents_online_percentage",
+      "metric_value": "98.0",
+      "metric_type": "percentage",
+      "unit": "%"
+    }
+  ]
 }
 ```
 

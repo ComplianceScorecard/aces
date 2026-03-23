@@ -1,5 +1,11 @@
 # Entity Dictionary
 
+!!! warning "Draft v0.1"
+    This page is in draft. Content may change before v1.0.
+
+---
+
+
 Canonical definitions for the eight core entities in the ACES data model.
 Each entry includes the canonical name, definition, alternate names observed in production codebases, and the canonical field set.
 
